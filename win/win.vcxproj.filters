@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\IBFS">
+      <UniqueIdentifier>{ea68ee2b-b6e3-42a3-8dbf-66e116e233ed}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\dimacs_reader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\check_result.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\alg_gh.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\alg_oc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ordered_cuts.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\gomory_hu_wrapper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\gomory_hu.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\graph_with_tree.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\IBFS\ibfs.h">
+      <Filter>Header Files\IBFS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\IBFS\BASE\base.h">
+      <Filter>Header Files\IBFS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\IBFS\block.h">
+      <Filter>Header Files\IBFS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\IBFS\tmp_graph.h">
+      <Filter>Header Files\IBFS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\IBFS\buckets.h">
+      <Filter>Header Files\IBFS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\IBFS\BASE\base_gh.h">
+      <Filter>Header Files\IBFS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ordered_cuts.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\IBFS\BASE\base_oc.h">
+      <Filter>Header Files\IBFS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ordering.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\IBFS\ibfs_options.h">
+      <Filter>Header Files\IBFS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\IBFS\BASE\tree_via_bits.h">
+      <Filter>Header Files\IBFS</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

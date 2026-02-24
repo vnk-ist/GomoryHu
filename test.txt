@@ -1,0 +1,4 @@
+c test problem
+p cut       2       1
+a 1 2 5
+
