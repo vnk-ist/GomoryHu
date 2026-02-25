@@ -17,8 +17,6 @@ and its dynamic version from
     Copyright 2024-2025 Vladimir Kolmogorov (vnk@ist.ac.at).
 
     This software is under the GPL license.
-    If you require another license, you may consider using version 2.21
-    (which implements exactly the same algorithm, but does not have the option of reusing search trees).
 
     THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
     "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
